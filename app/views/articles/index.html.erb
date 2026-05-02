@@ -1,0 +1,10 @@
+<h1>Главная страница DevPulse</h1>
+<p>Добро пожаловать на наш сайт!</p>
+
+<% if logged_in? %>
+  <p>Вы вошли как: <%= current_user.email %></p>
+<% else %>
+  <p>Вы не вошли в систему.</p>
+  <%= link_to "Войти", login_path %>
+  <%= link_to "Зарегистрироваться", signup_path %>
+<% end %>
